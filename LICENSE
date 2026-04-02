@@ -1,0 +1,43 @@
+Relyance AI SDK License Agreement
+
+Copyright (c) 2026 Relyance AI, Inc. All rights reserved.
+
+This software development kit ("SDK") is the proprietary and confidential
+property of Relyance AI, Inc. ("Relyance").
+
+GRANT OF LICENSE. Subject to the terms of your separately executed license
+agreement with Relyance (the "Agreement"), Relyance grants you a limited,
+non-exclusive, non-transferable, non-sublicensable license to use this SDK
+solely in connection with your authorized use of the Relyance platform as
+set forth in the Agreement.
+
+RESTRICTIONS. You may not, and may not permit any third party to:
+(a) copy, modify, or create derivative works of the SDK;
+(b) distribute, sell, lease, sublicense, or otherwise transfer the SDK to
+    any third party;
+(c) reverse engineer, decompile, disassemble, or otherwise attempt to derive
+    the source code of any binary components of the SDK;
+(d) remove or alter any proprietary notices, labels, or marks on the SDK;
+(e) use the SDK for any purpose not expressly permitted under the Agreement.
+
+OWNERSHIP. The SDK and all copies thereof are owned by Relyance and are
+protected by copyright and other intellectual property laws. Relyance retains
+all rights not expressly granted herein.
+
+NO WARRANTY. THE SDK IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+LIMITATION OF LIABILITY. IN NO EVENT SHALL RELYANCE BE LIABLE FOR ANY
+INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING
+OUT OF OR RELATED TO YOUR USE OF THE SDK.
+
+TERMINATION. This license terminates automatically upon expiration or
+termination of the Agreement, or upon your breach of any term herein. Upon
+termination, you must cease all use of the SDK and destroy all copies in
+your possession.
+
+This license is governed by the terms of the Agreement. If there is any
+conflict between this license and the Agreement, the Agreement shall prevail.
+
+For questions, contact: it.serviceaccount@relyance.ai
